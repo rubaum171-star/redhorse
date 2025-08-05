@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Horse - Energia Selvagem</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo-area">
+        <img src="images/redhorse-logo.png" alt="Logo Red Horse" class="logo">
+        <span class="brand">RED HORSE</span>
+      </div>
+      <nav class="nav" id="navbar">
+        <ul class="nav-links">
+          <li><a href="#energydrinks" class="active">ENERGY DRINKS</a></li>
+          <li><a href="#eventos">EVENTOS</a></li>
+          <li><a href="#atletas">ATLETAS</a></li>
+          <li><a href="#tv">RED HORSE TV</a></li>
+        </ul>
+      </nav>
+      <div class="right-icons">
+        <i class="fas fa-search search-icon"></i>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active" data-bg-color="#f8f8f8" data-theme="light">
+        <div class="hero-wrapper">
+          <div class="hero-can-container">
+            <img src="images/redhorse-can.png" alt="Red Horse Energy Drink" class="floating-can">
+          </div>
+          <div class="hero-content">
+            <h1>ENERGIA <span>SELVAGEM</span></h1>
+            <p>Desperte o animal que há em você</p>
+            <a href="#produtos" class="cta-button" id="cta-button">EXPERIMENTE AGORA</a>
+          </div>
+        </div>
+      </div>
+      
+    <!-- Slide 2 - Novo Produto -->
+    <div class="hero-slide" data-bg-color="#1a1a1a" data-theme="dark">
+      <div class="hero-wrapper">
+        <div class="hero-can-container">
+          <img src="images/redhorse-can-zero.png" alt="Red Horse Zero" class="floating-can">
+        </div>
+        <div class="hero-content">
+          <h1><span class="white-text">ENERGIA</span> <span>PURA</span></h1>
+          <p>Toda a potência, zero açúcar</p>
+          <a href="#produtos" class="cta-button" id="cta-button-2">EXPERIMENTE AGORA</a>
+        </div>
+      </div>
+    </div>
+          
+          <!-- Slide 3 - Edição Limitada -->
+    <div class="hero-slide" data-bg-color="#4a90e2" data-theme="dark"> <!-- Azul claro -->
+      <div class="hero-wrapper">
+        <div class="hero-can-container">
+          <img src="images/redhorse-can-limited.png" alt="Red Horse Edição Limitada" class="floating-can">
+        </div>
+        <div class="hero-content">
+          <h1><span class="white-text">ENERGIA</span> <span>EXTREMA</span></h1>
+          <p class="white-text">Edição limitada com sabor intenso</p>
+          <a href="#produtos" class="cta-button" id="cta-button-3">EXPERIMENTE AGORA</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="slide-controls">
+      <button class="slide-prev" aria-label="Slide anterior">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="slide-dots"></div>
+      <button class="slide-next" aria-label="Próximo slide">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </section>
+
+  <section class="events-section">
+    <h2>PRÓXIMOS EVENTOS</h2>
+    <div class="events-grid">
+      <div class="event-card">
+        <img src="images/evento-downhill.jpg" alt="Downhill Extremo">
+        <div class="event-info">
+          <h3>RED HORSE DOWNHILL</h3>
+          <p class="event-date" data-date="2024-12-15">15 DEZ 2024</p>
+          <p class="event-location">Chapada Diamantina - BA</p>
+          <div class="countdown"></div>
+          <a href="#" class="event-button">SAIBA MAIS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="energy-section">
+    <div class="energy-container">
+      <h2>NÍVEL DE ENERGIA</h2>
+      <div class="energy-bar">
+        <div class="energy-level" id="energyLevel"></div>
+      </div>
+      <p class="energy-text">CARREGANDO ENERGIA SELVAGEM...</p>
+    </div>
+  </section>
+
+<section class="video-carousel-section">
+    <div class="section-header">
+      <h2>DO MUNDO DA RED HORSE</h2>
+      <a href="#" class="view-all">VER TUDO →</a>
+    </div>
+    
+    <div class="video-carousel-container">
+      <!-- Primeira linha -->
+      <div class="video-grid-row">
+        <!-- Vídeo 1 - Surf -->
+        <div class="video-item small">
+          <div class="video-thumbnail" data-video-id="RcZ975jFkl4">
+            <img src="https://img.youtube.com/vi/RcZ975jFkl4/maxresdefault.jpg" alt="Surf Extremo" class="video-poster">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <h3>CAMPEONATO DE SURF EXTREMO</h3>
+            <p class="category">Esportes Radicais</p>
+          </div>
+        </div>
+        
+        <!-- Vídeo 2 - MotoCross -->
+        <div class="video-item small">
+          <div class="video-thumbnail" data-video-id="TrYbC5Vm7ys">
+            <img src="https://img.youtube.com/vi/TrYbC5Vm7ys/maxresdefault.jpg"alt="MotoCross" class="video-poster">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <h3>RED HORSE MOTOCROSS</h3>
+            <p class="category">Moto Esporte</p>
+          </div>
+        </div>
+        
+        <!-- Vídeo 3 - Festival -->
+        <div class="video-item large">
+          <div class="video-thumbnail" data-video-id="_oILygKiNDk">
+            <img src="https://img.youtube.com/vi/_oILygKiNDk/maxresdefault.jpg" alt="Festival de Música" class="video-poster">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <h3>FESTIVAL DE MÚSICA RED HORSE</h3>
+            <p class="category">Música e Energia</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Segunda linha -->
+      <div class="video-grid-row">
+        <!-- Vídeo 4 - Skate -->
+        <div class="video-item large">
+          <div class="video-thumbnail" data-video-id="ZsyuAaI7-W4">
+            <img src="https://img.youtube.com/vi/ZsyuAaI7-W4/maxresdefault.jpg" alt="Skate Profissional" class="video-poster">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <h3>SKATE PROFISSIONAL</h3>
+            <p class="category">Skateboarding</p>
+          </div>
+        </div>
+        
+        <!-- Vídeo 5 - Mountain Bike -->
+        <div class="video-item small">
+          <div class="video-thumbnail" data-video-id="iWWUSiERE2I">
+            <img src="https://img.youtube.com/vi/iWWUSiERE2I/maxresdefault.jpg" alt="Mountain Bike" class="video-poster">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <h3>MOUNTAIN BIKE EXTREMO</h3>
+            <p class="category">Ciclismo</p>
+          </div>
+        </div>
+        
+        <!-- Vídeo 6 - Parkour -->
+        <div class="video-item small">
+          <div class="video-thumbnail" data-video-id="cdCdtfjm3g8">
+            <img src="https://img.youtube.com/vi/cdCdtfjm3g8/maxresdefault.jpg" alt="Parkour Urbano" class="video-poster">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <h3>PARKOUR URBANO</h3>
+            <p class="category">Esporte Radical</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Modal de Vídeo -->
+    <div class="video-modal" id="videoModal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="video-container">
+          <iframe id="videoFrame" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+</section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="images/redhorse-logo-white.png" alt="Red Horse Logo">
+      </div>
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>PRODUTOS</h4>
+          <ul>
+            <li><a href="#">Red Horse Original</a></li>
+            <li><a href="#">Red Horse Zero</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>SOBRE</h4>
+          <ul>
+            <li><a href="#">Nossa História</a></li>
+            <li><a href="#">Patrocínios</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 RED HORSE ENERGY DRINK. TODOS OS DIREITOS RESERVADOS.</p>
+    </div>
+  </footer>
+
+  <df-messenger
+    intent="WELCOME"
+    chat-title="Chatbot-Red-Horse"
+    agent-id="d9052e7e-024a-4fa6-b4ad-0b56c8bc46c9"
+    language-code="pt-br"
+    chat-icon="https://storage.googleapis.com/cloudprod-apiai/59e2aeb6-28d6-416d-a6b0-c5c5e57f4f36_x.png"
+  ></df-messenger>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
